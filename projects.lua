@@ -14,4 +14,5 @@ return {
   { id = 'NVIM', cwd = '~/.config/nvim' },
   { id = 'Download', cwd = '/mnt/c/Users/k-katsuno3050/Downloads' },
   { id = 'temp', cwd = '~/temp' },
+  { id = 'learning', cwd = '/mnt/c/Users/k-katsuno3050/Desktop/obsidian/learning' },
 }
